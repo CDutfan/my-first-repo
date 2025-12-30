@@ -1,4 +1,4 @@
-# 这是一个简单的 Python 程序，计算从 1 到 10 的和
+# 这是一个简单的 Python 程序，计算从 1 到 10 的和;
 
 def calculate_sum():
     total = 0
